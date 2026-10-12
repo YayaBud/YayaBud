@@ -7,12 +7,12 @@ B.Tech CSE at Amity University, Noida (2024–2028). I work on **medical imaging
 #### Papers
 - **Rethinking GQA Evaluation: How Answer Normalisation and Type Weighting Alter Small Vision-Language Model Rankings.** INSPECT 2026, accepted (IEEE Xplore). Code and data: [gqa-eval-normalisation](https://github.com/YayaBud/gqa-eval-normalisation)
 - **Selection–Generation Decomposition for Inference-Time Information Fusion in Small Vision–Language Models.** Submitted to *Information Fusion* (Elsevier).
-- **NetrAD: Pixel-Space Diffusion for Microaneurysm-Scale Anomaly Detection, and Why Aggregate Scores Miss It.** In preparation for *Medical Image Analysis*. Code: [NetrAi](https://github.com/YayaBud/NetrAi)
+- **NetrAD: Pixel-Space Diffusion for Microaneurysm-Scale Anomaly Detection, and Why Aggregate Scores Miss It.** Submitted to *Medical Image Analysis* (Elsevier). Code released on acceptance.
 
 #### Projects
 | | |
 |---|---|
-| [**NetrAD**](https://github.com/YayaBud/NetrAi) | Label-free diffusion model for retinal lesions. Beats 14 unsupervised methods on microaneurysms (2.4–7.5× the random floor; every competitor under 1.5×). |
+| **NetrAD** | Label-free diffusion model for retinal lesions. Beats 14 unsupervised methods on microaneurysms (2.4–7.5× the random floor; every competitor under 1.5×). Paper under review; code released on acceptance. |
 | [**gqa-eval-normalisation**](https://github.com/YayaBud/gqa-eval-normalisation) | How one scoring rule moves VLM leaderboards by up to 12.5 points. Every number regenerates from stored outputs, no GPU needed. |
 | [**FloodSight**](https://github.com/YayaBud/floodsight) | Smart India Hackathon 2026: dam-break consequence engine with a from-scratch 2D shallow-water solver, road cuts and evacuation routing. 300 tests. |
 | [**PlayHack ML**](https://github.com/YayaBud/playhack-ml-track-2026) | IIT Guwahati: injury-risk prediction with leak-free CV and a decision rule derived from the scoring metric. |
